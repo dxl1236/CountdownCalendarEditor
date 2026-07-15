@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountdownCalendarEditor", "CountdownCalendarEditor.csproj", "{98960D7C-0A2F-4D0E-9D6B-BE014F82D1AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountdownCalendarEditor.Tests", "Tests\CountdownCalendarEditor.Tests.csproj", "{4AF256F8-9E53-43C3-A854-CE17F4A6205A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{98960D7C-0A2F-4D0E-9D6B-BE014F82D1AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98960D7C-0A2F-4D0E-9D6B-BE014F82D1AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98960D7C-0A2F-4D0E-9D6B-BE014F82D1AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98960D7C-0A2F-4D0E-9D6B-BE014F82D1AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AF256F8-9E53-43C3-A854-CE17F4A6205A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AF256F8-9E53-43C3-A854-CE17F4A6205A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AF256F8-9E53-43C3-A854-CE17F4A6205A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AF256F8-9E53-43C3-A854-CE17F4A6205A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
